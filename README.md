@@ -6,7 +6,6 @@
 - Distributed Systems
 - Databases
 - Programming Languages/Compilers
-- Technical writing
 <!-- INTEREEST-LIST:END -->
 
 ### Blog Posts:
