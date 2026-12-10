@@ -1,5 +1,5 @@
-<h1 align="center">Hi 👋, I'm Chrispine.</h1>
-<h3 align="center">A software engineer based in Nairobi, Kenya.</h3>
+<h1 align="center">Hi 👋, I'm Chiedo.</h1>
+<h3 align="center">A systems/research engineer based in Nairobi, Kenya.</h3>
 
 ### Technical Interests:
 <!-- INTEREEST-LIST:START -->
